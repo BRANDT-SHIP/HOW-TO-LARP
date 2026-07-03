@@ -1,0 +1,27 @@
+nav a {
+    color:rgb(0, 238, 255);
+    color: #ff0000;
+}
+/* <ul> */
+/* <li>Item <span>one</span><li> */
+a:hover{
+    text-shadow: 0 0 10px rgb(0,238,255);
+}
+nav {
+    background-color: aquamarine ;
+    padding: 15px;
+}
+.box { 
+        width:350px;
+        height: 150px;
+        margin: 150px;
+        padding: 25px;
+        border: 5px solid black;
+        }
+
+.center {
+    text-align: center;
+}
+.RightAnswer {
+    position: relative;
+}
